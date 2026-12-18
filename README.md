@@ -357,28 +357,7 @@ Potential improvements include:
 7. Implementing cloud deployment for wider accessibility.
 8. Developing business analytics reports from sentiment classification results.
 
-## 11. Project Learning Outcomes
 
-This project demonstrates practical implementation of several important AI and software engineering concepts:
-
-- Natural Language Processing fundamentals.
-- Text preprocessing and feature engineering.
-- Supervised machine learning.
-- Multi-class classification.
-- Model training and performance evaluation.
-- Data visualisation.
-- Interactive application development.
-- Python project organisation.
-- Automated testing with Pytest.
-- Version control and GitHub project management.
-
-## 12. Author and Project Information
-
-**Project:** AI Sentiment Analysis System
-
-**Domain:** Artificial Intelligence and Machine Learning
-
-**Programming Language:** Python
 
 **Project Type:** Practical Machine Learning Portfolio Project
 
