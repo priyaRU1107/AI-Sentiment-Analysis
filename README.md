@@ -189,7 +189,7 @@ This helps identify potential issues and improves the reliability of the applica
 
 The application follows the workflow below:
 
-```text
+```
 Customer Reviews
        |
        v
@@ -231,7 +231,7 @@ Positive / Negative / Neutral
 
 The project follows a modular directory structure to maintain code organisation, readability and maintainability.
 
-```text
+```
 AI-Sentiment-Analysis/
 │
 ├── data/
@@ -282,19 +282,19 @@ python create_dataset.py
 
 ### Train the Machine Learning Model
 
-```bash
+```
 python train_model.py
 ```
 
 ### Launch the Streamlit Application
 
-```bash
+```
 streamlit run app.py
 ```
 
 ### Execute Automated Tests
 
-```bash
+```
 python -m pytest test_model.py -v
 ```
 
