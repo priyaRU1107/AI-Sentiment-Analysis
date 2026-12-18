@@ -276,7 +276,7 @@ Execute the following commands in the project directory.
 
 ### Generate the Dataset
 
-```bash
+```
 python create_dataset.py
 ```
 
